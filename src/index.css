@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-cream: #FAF8F5;
+  --color-beige: #F2EFE9;
+  --color-espresso: #1C1917;
+  --color-champagne: #C5A059;
+  --color-champagne-deep: #9A7836;
+  --color-stone-muted: #6B6560;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF8F5;
+    color: #1C1917;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes alba-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-alba-marquee {
+  animation: alba-marquee 48s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-alba-marquee,
+.marquee-wrapper:focus-within .animate-alba-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

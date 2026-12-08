@@ -1,0 +1,6 @@
+{
+  "name": "Alba — Curated Luxury & Fragrance",
+  "description": "Minimalist luxury e-commerce storefront for Alba featuring sculpted accessories, leather bags, and ready-to-wear and custom-blend perfumes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
